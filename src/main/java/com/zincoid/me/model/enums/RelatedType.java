@@ -11,7 +11,8 @@ public enum RelatedType {
     MOMENT(0),
     ARTICLE(1),
     AVATAR(2),
-    CHAT(3);
+    CHAT(3),
+    REPO(4);
 
     @EnumValue
     private final Integer value;
