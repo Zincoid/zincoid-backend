@@ -15,7 +15,10 @@ public enum NotificationType {
     CHAT_MENTION(4),
     SYSTEM(5),
     LIKE(6),
-    REGISTER(7);
+    REGISTER(7),
+    ACCESS_REQUEST(8),
+    ACCESS_APPROVED(9),
+    ACCESS_REJECTED(10);
 
     @EnumValue
     private final Integer value;
