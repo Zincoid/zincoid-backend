@@ -18,7 +18,8 @@ public enum NotificationType {
     REGISTER(7),
     ACCESS_REQUEST(8),
     ACCESS_APPROVED(9),
-    ACCESS_REJECTED(10);
+    ACCESS_REJECTED(10),
+    REQUEST(11);
 
     @EnumValue
     private final Integer value;
