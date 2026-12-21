@@ -38,3 +38,4 @@ src/test/file/
 /application-dev.yml
 /application-prod.yml
 /DEPLOY.md
+/AGENTS.md
