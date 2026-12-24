@@ -2,7 +2,7 @@
 
 Zincoid 个人站点的后端服务。
 
-[站点前端](https://github.com/Zincoid/Zincoid-vue) · [线上站点](https://zincoid.online)
+[站点前端](https://github.com/Zincoid/zincoid-frontend) · [线上站点](https://zincoid.online)
 
 ## 技术栈
 
@@ -43,7 +43,7 @@ Spring Boot 会从**工作目录**加载外部配置（`./application.yml`、`./
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
 ```
 
-默认监听 `http://localhost:8080`（由 `zincoid.port` 决定）。前端 `Zincoid-vue` 的 Vite 开发服务器会把 `/api`、`/uploads`、`/thumbnails` 代理到这里。
+默认监听 `http://localhost:8080`（由 `zincoid.port` 决定）。前端 `zincoid-frontend` 的 Vite 开发服务器会把 `/api`、`/uploads`、`/thumbnails` 代理到这里。
 
 ## 构建
 
