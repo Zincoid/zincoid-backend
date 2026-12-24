@@ -1,6 +1,8 @@
-# Zincoid
+# Zincoid 个人站点后端
 
-个人站点后端：Spring Boot 服务，为独立前端 [Zincoid-vue](https://github.com/Zincoid/Zincoid-vue) 提供 REST API（`/api`）、文件（`/uploads`）和缩略图（`/thumbnails`），并负责 Markdown 渲染、JWT 鉴权与文件访问控制。线上地址：[zincoid.online](https://zincoid.online)。
+Zincoid 个人站点的后端服务。
+
+[站点前端](https://github.com/Zincoid/Zincoid-vue) · [线上站点](https://zincoid.online)
 
 ## 技术栈
 

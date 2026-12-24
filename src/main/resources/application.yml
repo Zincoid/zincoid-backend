@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: Zincoid-springboot
+    name: zincoid-backend
   profiles:
     active: prod
   datasource:

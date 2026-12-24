@@ -11,9 +11,9 @@
     </parent>
 
     <groupId>com.zincoid</groupId>
-    <artifactId>Zincoid-springboot</artifactId>
+    <artifactId>zincoid-backend</artifactId>
     <version>1.0.0</version>
-    <name>Zincoid-springboot</name>
+    <name>Zincoid Backend</name>
     <description>Zincoid's website backend</description>
 
     <url/>
